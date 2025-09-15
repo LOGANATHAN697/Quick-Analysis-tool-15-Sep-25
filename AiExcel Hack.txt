@@ -1,0 +1,12 @@
+AiExcel Hack
+
+Show % of Total in Excel with just a few clicks!**
+
+## ✨ **Workflow: Show % of Total in Excel**
+
+1️⃣ Select the range with **salary values** 💰
+2️⃣ Click on the **small box (Quick Analysis tool)** 📊
+3️⃣ Go to **Totals** ➕
+4️⃣ Select **% of Total** 📉
+✅ Done! If you change a number, the % will update automatically 🔄
+
